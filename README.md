@@ -5,7 +5,7 @@ A Python library for attributing contributions of context sources in Retrieval-A
 ## Installation
 
 ```bash
-pip install attribution
+pip install attribution-lib
 ```
 
 ## Features

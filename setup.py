@@ -26,18 +26,18 @@ def parse_requirements(filename="requirements.txt"):
 
 
 setup(
-    name="attribution",
-    version="0.1.0",
-    author="Your Name",
-    author_email="your.email@example.com",
-    description="A library for attributing contributions of context sources in RAG systems",
+    name="attribution-lib",
+    version="0.2.0",
+    author="Siddhant Rai",
+    author_email="rsiddhant73@gmail.com",
+    description="A library for constructing citable prompts and attributing contributions of context sources in RAG systems",
     long_description=long_description,
     long_description_content_type="text/markdown",
-    url="https://github.com/yourusername/attribution",
+    url="https://github.com/siddhant230/Attribution_package",
     project_urls={
-        "Bug Tracker": "https://github.com/yourusername/attribution/issues",
-        "Documentation": "https://github.com/yourusername/attribution#readme",
-        "Source Code": "https://github.com/yourusername/attribution",
+        "Bug Tracker": "https://github.com/siddhant230/Attribution_package/issues",
+        "Documentation": "https://github.com/siddhant230/Attribution_package#readme",
+        "Source Code": "https://github.com/siddhant230/Attribution_package",
     },
     packages=find_packages(),
     classifiers=[
